@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NIFE - Tecnologías</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="./script.js" defer></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+
+<body>
+    <header class="main-header">
+        <nav class="navbar">
+            <div class="nav-brand">
+                <img class="logo" src="./assets/images/logo.jpeg" alt="">
+                <span class="brand-text">NIFE</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="tecnologias.html">Tecnologías</a></li>
+                <li><a href="noticias.html">Noticias</a></li>
+                <li><a href="juegos.html">Juegos</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="tecnologias" class="tech-section">
+            <div class="container">
+                <h2 class="section-title">Tecnologías de IA en Entretenimiento</h2>
+
+                <div class="tech-grid">
+                    <div class="tech-card">
+                        <h3>🤖 Videojuegos y Personajes No Jugables (NPCs) Inteligentes</h3>
+                        <p>La IA es la base del comportamiento realista y adaptativo de los **NPCs**. Permite que los
+                            enemigos y aliados tomen decisiones complejas, adapten estrategias y reaccionen al entorno
+                            de manera dinámica, creando una inmersión sin precedentes.</p>
+                        <ul>
+                            <li>**Ejemplos:**
+                                <ul>
+                                    <li>Comportamiento táctico avanzado en juegos como *The Last of Us Part II*.</li>
+                                    <li>Defensas que aprenden el estilo de juego del usuario en simuladores deportivos
+                                        como *FIFA*.</li>
+                                </ul>
+                            </li>
+                        </ul>
+                        <a href="https://www.hp.com/co-es/shop/tech-takes/inteligencia-artificial-en-videojuegos-como-la-ia-transforma-la-industria-del-gaming"
+                            target="_blank" class="tech-link">Más sobre IA en Gaming</a>
+                    </div>
+
+                    <div class="tech-card">
+                        <h3>🎥 Streaming y Sistemas de Recomendación</h3>
+                        <p>Plataformas como **Netflix** o **Spotify** usan la IA para analizar vastas cantidades de
+                            datos de usuarios (historial de visualización, interacciones, hora de uso) y ofrecer
+                            **recomendaciones personalizadas** altamente precisas, mejorando la retención y el tiempo de
+                            permanencia.</p>
+                        <ul>
+                            <li>**Aplicaciones:**
+                                <ul>
+                                    <li>Optimización de portadas de contenido según el gusto del usuario.</li>
+                                    <li>Ajuste dinámico de la calidad de video para reducir el 'buffering'.</li>
+                                </ul>
+                            </li>
+                        </ul>
+                        <a href="https://nodd3r.com/blog/netflix-utiliza-la-inteligencia-artificial-para-personalizar-sus-recomendaciones"
+                            target="_blank" class="tech-link">Algoritmos de Recomendación</a>
+                    </div>
+
+                    <div class="tech-card">
+                        <h3>🎨 Creación de Contenido con IA Generativa (Cine y Música)</h3>
+                        <p>La **IA Generativa** crea contenido original a partir de datos existentes. Está
+                            revolucionando la producción, desde la fase de guion hasta la postproducción, ofreciendo
+                            nuevas herramientas a artistas y cineastas para la eficiencia y la innovación creativa.</p>
+                        <ul>
+                            <li>**Usos Clave:**
+                                <ul>
+                                    <li>Generación de videos a partir de texto (como con modelos tipo **Sora**).</li>
+                                    <li>Creación de efectos de sonido y bandas sonoras originales.</li>
+                                </ul>
+                            </li>
+                        </ul>
+                        <a href="https://cva.cl/como-la-inteligencia-artificial-esta-transformando-la-produccion-de-video-e-imagenes"
+                            target="_blank" class="tech-link">Impacto en Producción Audiovisual</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <hr>
+
+        <section id="interactive" class="interactive-section">
+            <div class="container">
+                <h2 class="section-title">Explorador Interactivo de Tecnologías</h2>
+
+                <p class="intro-text">Descubre las áreas donde la IA está dejando su huella más profunda en el
+                    entretenimiento. Haz clic en cada área para explorar conceptos clave.</p>
+
+                <div class="tech-explorador">
+                    <div class="explorador-item" onclick="showInfo('procedural')">
+                        <h4>🌌 Generación Procedural</h4>
+                        <p class="info-snippet">Creación de mundos y niveles infinitos.</p>
+                        <div id="info-procedural" class="info-detail" style="display:none;">
+                            <p>Algoritmos de IA, como los usados en juegos tipo *No Man's Sky*, crean automáticamente
+                                vastos entornos digitales, planetas, criaturas y ecosistemas, ofreciendo una exploración
+                                virtual ilimitada y única para cada jugador. Esto reduce drásticamente el tiempo de
+                                desarrollo.</p>
+                            <a href="https://www.lenovo.com/es/es/gaming/ai-in-gaming/ai-in-procedural-content-gen/"
+                                target="_blank">Ver ejemplos (Lenovo)</a>
+                        </div>
+                    </div>
+
+                    <div class="explorador-item" onclick="showInfo('personalizacion')">
+                        <h4>🎯 Personalización de la Experiencia</h4>
+                        <p class="info-snippet">Contenido que se adapta al jugador/espectador.</p>
+                        <div id="info-personalizacion" class="info-detail" style="display:none;">
+                            <p>En videojuegos, la IA puede modificar la trama, la dificultad y las interacciones de los
+                                personajes en función de las decisiones y el estilo de juego del usuario. En streaming,
+                                adapta no solo las recomendaciones, sino también elementos visuales como las miniaturas.
+                            </p>
+                            <a href="https://inspiraia.com/machine-learning/netflix-recomendaciones-personalizadas/"
+                                target="_blank">Personalización en Netflix</a>
+                        </div>
+                    </div>
+
+                    <div class="explorador-item" onclick="showInfo('eficiencia')">
+                        <h4>⚙️ Automatización y Eficiencia</h4>
+                        <p class="info-snippet">Optimización de flujos de trabajo de producción.</p>
+                        <div id="info-eficiencia" class="info-detail" style="display:none;">
+                            <p>La IA acelera tareas tediosas en la postproducción de cine (edición, subtitulación,
+                                doblaje con sincronización labial) y en el desarrollo de juegos (pruebas de juego
+                                automatizadas con bots). Herramientas como **Flawless AI** ejemplifican esta eficiencia.
+                            </p>
+                            <a href="https://bigvu.tv/es/blog/the-role-of-ai-in-video-production-and-editing"
+                                target="_blank">IA en Edición de Video</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contacto" class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img class="logo" src="./assets/images/images.png" alt="">
+                    <div class="brand-info">
+                        <h3>NIFE</h3>
+                        <p>Explorando el futuro de la IA en el entretenimiento</p>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <div class="link-group">
+                        <h4>Navegación</h4>
+                        <ul>
+                            <li><a href="index.html">Inicio</a></li>
+                            <li><a href="tecnologias.html">Tecnologías</a></li>
+                            <li><a href="noticias.html">Noticias</a></li>
+                            <li><a href="juegos.html">Juegos</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="link-group">
+                        <h4>Recursos</h4>
+                        <ul>
+                            <li><a href="https://www.grandviewresearch.com/industry-analysis/artificial-intelligence-ai-media-entertainment-market-report"
+                                    target="_blank">Reportes de Mercado</a></li>
+                            <li><a href="https://amt-lab.org/blog/2024/9/a-new-era-of-ai-in-the-entertainment-industry"
+                                    target="_blank">Investigación Académica</a></li>
+                            <li><a href="https://reports.weforum.org/docs/WEF_Artificial_Intelligence_in_Media_Entertainment_and_Sport_2025.pdf"
+                                    target="_blank">Reporte WEF</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="link-group">
+                        <h4>Síguenos</h4>
+                        <div class="social-links">
+                            <a href="https://instagram.com/_gginocolombano" target="_blank">
+                                <i class="fab fa-instagram"></i>
+                                @_gginocolombano
+                            </a>
+                            <a href="https://youtube.com/@ginocolombano4418" target="_blank">
+                                <i class="fab fa-youtube"></i>
+                                @ginocolombano4418
+                            </a>
+                            <a href="https://tiktok.com/@gginocolombano_" target="_blank">
+                                <i class="fab fa-tiktok"></i>
+                                @gginocolombano_
+                            </a>
+                            <a href="mailto:ginocolombano557@gmail.com">
+                                <i class="fas fa-envelope"></i>
+                                ginocolombano557@gmail.com
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 NIFE - Instituto La Santísima Trinidad. Todos los derechos reservados.</p>
+                <p class="attribution">Desarrollado con ❤️ para explorar el futuro de la IA en entretenimiento</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="scroll-to-top" onclick="scrollToTop()">
+        <i class="fas fa-chevron-up"></i>
+    </div>
+
+    <script src="script.js"></script>
+
+    <script>
+        function showInfo(id) {
+            const infoDetail = document.getElementById('info-' + id);
+            // Cierra todos los demás detalles
+            document.querySelectorAll('.info-detail').forEach(detail => {
+                if (detail.id !== infoDetail.id) {
+                    detail.style.display = 'none';
+                }
+            });
+            // Abre o cierra el detalle seleccionado
+            if (infoDetail.style.display === 'block') {
+                infoDetail.style.display = 'none';
+            } else {
+                infoDetail.style.display = 'block';
+            }
+        }
+    </script>
+</body>
+
+</html>

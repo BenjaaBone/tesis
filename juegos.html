@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NIFE - Juegos</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="./script.js" defer></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+
+<body>
+    <header class="main-header">
+        <nav class="navbar">
+            <div class="nav-brand">
+                <img class="logo" src="./assets/images/logo.jpeg" alt="">
+                <span class="brand-text">NIFE</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="tecnologias.html">Tecnologías</a></li>
+                <li><a href="noticias.html">Noticias</a></li>
+                <li><a href="juegos.html">Juegos</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="juegos" class="games-section">
+            <div class="container">
+                <h2 class="section-title">Mini-Juegos Interactivos Impulsados por IA 🤖🎮</h2>
+
+                <p class="section-description">Explora el potencial de la Inteligencia Artificial jugando a estas
+                    experiencias interactivas, muchas de las cuales utilizan Modelos de Lenguaje Grande (LLMs) y
+                    aprendizaje automático para generar contenido, historias o retos en tiempo real.</p>
+
+                <div class="games-grid">
+
+                    <article class="game-card">
+                        <div class="card-icon"><i class="fas fa-scroll"></i></div>
+                        <h3>AI Dungeon</h3>
+                        <p>Una aventura de texto infinita impulsada por IA. Elige un escenario (fantasía, misterio,
+                            etc.) y escribe tus acciones. La IA actúa como el Maestro del Juego, generando la historia
+                            en tiempo real basándose en tus comandos.</p>
+                        <a href="https://play.aidungeon.io/" target="_blank" class="play-link">
+                            <i class="fas fa-play-circle"></i> Jugar Ahora
+                        </a>
+                        <span class="ia-type">IA Principal: LLM (Generación de Texto)</span>
+                    </article>
+
+                    <article class="game-card">
+                        <div class="card-icon"><i class="fas fa-brain"></i></div>
+                        <h3>Akinator</h3>
+                        <p>El famoso genio web que adivina cualquier personaje, real o ficticio, haciendo una serie de
+                            preguntas. Utiliza un algoritmo de búsqueda avanzado y aprendizaje automático para refinar
+                            sus conjeturas.</p>
+                        <a href="https://es.akinator.com/" target="_blank" class="play-link">
+                            <i class="fas fa-play-circle"></i> Jugar Ahora
+                        </a>
+                        <span class="ia-type">IA Principal: Algoritmos de Búsqueda/Clasificación</span>
+                    </article>
+
+                    <article class="game-card">
+                        <div class="card-icon"><i class="fas fa-language"></i></div>
+                        <h3>Semantris (Google AI)</h3>
+                        <p>Un juego de palabras tipo Tetris que utiliza IA para adivinar el significado semántico.
+                            Introduce una pista y la IA intenta encontrar la palabra más relacionada para eliminar
+                            bloques. Disponible en Arcade y Puzzle.</p>
+                        <a href="https://research.google.com/semantris/" target="_blank" class="play-link">
+                            <i class="fas fa-play-circle"></i> Jugar Ahora
+                        </a>
+                        <span class="ia-type">IA Principal: Procesamiento de Lenguaje Natural (PNL)</span>
+                    </article>
+                </div>
+                <h3 class="subsection-title">Explora Otros Experimentos de IA</h3>
+                <div class="experiments-list">
+                    <ul>
+                        <li>
+                            <i class="fas fa-flask"></i> **Google Arts & Culture Experiments:** Plataforma con diversas
+                            herramientas interactivas que utilizan IA para la creación de arte, música y poesía.
+                            <a href="https://artsandculture.google.com/search?q=AI%20Experiments" target="_blank"
+                                class="external-link">Ver Experimentos</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div class="scroll-to-top" onclick="scrollToTop()">
+        <i class="fas fa-chevron-up"></i>
+    </div>
+
+    <script src="script.js"></script>
+    <footer id="contacto" class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img class="logo" src="./assets/images/images.png" alt="">
+                    <div class="brand-info">
+                        <h3>NIFE</h3>
+                        <p>Explorando el futuro de la IA en el entretenimiento</p>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <div class="link-group">
+                        <h4>Navegación</h4>
+                        <ul>
+                            <li><a href="index.html">Inicio</a></li>
+                            <li><a href="tecnologias.html">Tecnologías</a></li>
+                            <li><a href="noticias.html">Noticias</a></li>
+                            <li><a href="juegos.html">Juegos</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="link-group">
+                        <h4>Recursos</h4>
+                        <ul>
+                            <li><a href="https://www.grandviewresearch.com/industry-analysis/artificial-intelligence-ai-media-entertainment-market-report"
+                                    target="_blank">Reportes de Mercado</a></li>
+                            <li><a href="https://amt-lab.org/blog/2024/9/a-new-era-of-ai-in-the-entertainment-industry"
+                                    target="_blank">Investigación Académica</a></li>
+                            <li><a href="https://reports.weforum.org/docs/WEF_Artificial_Intelligence_in_Media_Entertainment_and_Sport_2025.pdf"
+                                    target="_blank">Reporte WEF</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="link-group">
+                        <h4>Síguenos</h4>
+                        <div class="social-links">
+                            <a href="https://instagram.com/_gginocolombano" target="_blank">
+                                <i class="fab fa-instagram"></i>
+                                @_gginocolombano
+                            </a>
+                            <a href="https://youtube.com/@ginocolombano4418" target="_blank">
+                                <i class="fab fa-youtube"></i>
+                                @ginocolombano4418
+                            </a>
+                            <a href="https://tiktok.com/@gginocolombano_" target="_blank">
+                                <i class="fab fa-tiktok"></i>
+                                @gginocolombano_
+                            </a>
+                            <a href="mailto:ginocolombano557@gmail.com">
+                                <i class="fas fa-envelope"></i>
+                                ginocolombano557@gmail.com
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 NIFE - Instituto La Santísima Trinidad. Todos los derechos reservados.</p>
+                <p class="attribution">Desarrollado con ❤️ para explorar el futuro de la IA en entretenimiento</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="scroll-to-top" onclick="scrollToTop()">
+        <i class="fas fa-chevron-up"></i>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

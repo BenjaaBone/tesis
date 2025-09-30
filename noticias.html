@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NIFE - Noticias</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="./script.js" defer></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+
+<body>
+    <header class="main-header">
+        <nav class="navbar">
+            <div class="nav-brand">
+                <img class="logo" src="./assets/images/logo.jpeg" alt="">
+                <span class="brand-text">NIFE</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="tecnologias.html">Tecnologías</a></li>
+                <li><a href="noticias.html">Noticias</a></li>
+                <li><a href="juegos.html">Juegos</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section id="noticias" class="news-section">
+            <div class="container">
+                <h2 class="section-title">Últimas Noticias y Fuentes</h2>
+
+                <div class="news-grid">
+
+                    <article class="news-card">
+                        <img src="./assets/images/ia_actores.jpg" alt="Imagen de actriz sintética generada por IA">
+                        <div class="card-content">
+                            <h3>Hollywood en Jaque: Actriz Creada por IA Firma con Agencia de Talento</h3>
+                            <p>El caso de "Tilly Norwood", la primera intérprete sintética, intensifica el debate sobre
+                                la sustitución de actores y los derechos de imagen digital. Productores buscan optimizar
+                                costos, pero los sindicatos exigen regulaciones claras.</p>
+                            <span class="news-source">Fuente: **Espinof** | 29/09/2025</span>
+                            <a href="#" class="read-more">Leer más &raquo;</a>
+                        </div>
+                    </article>
+
+                    <article class="news-card">
+                        <img src="./assets/images/ia_videojuegos.jpg"
+                            alt="Imagen de un videojuego con personajes creados por IA">
+                        <div class="card-content">
+                            <h3>Boom de la IA Generativa en Steam: 20% de los Lanzamientos en 2025 Usan IA</h3>
+                            <p>Un reciente estudio revela que uno de cada cinco juegos nuevos en Steam incorpora IA
+                                generativa (para arte, texturas o voces). La comunidad pide más transparencia a Valve
+                                sobre el contenido automatizado.</p>
+                            <span class="news-source">Fuente: **IGN España / Infobae** | 17/07/2025</span>
+                            <a href="#" class="read-more">Leer más &raquo;</a>
+                        </div>
+                    </article>
+
+                    <article class="news-card">
+                        <img src="./assets/images/ia_vfx.jpg" alt="Imagen de efectos visuales creados con IA">
+                        <div class="card-content">
+                            <h3>La IA Impulsa la Creatividad y Eficiencia en VFX y Doblaje Global</h3>
+                            <p>La integración de la IA permite a los estudios generar efectos visuales hiperrealistas y
+                                realizar doblajes multilingües indistinguibles del trabajo humano, acelerando la
+                                distribución y reduciendo los tiempos de postproducción.</p>
+                            <span class="news-source">Fuente: **La Voz de Galicia / Learning Heroes** |
+                                02/09/2025</span>
+                            <a href="#" class="read-more">Leer más &raquo;</a>
+                        </div>
+                    </article>
+
+                </div>
+                <h3 class="subsection-title">Fuentes de Investigación y Ética</h3>
+                <div class="sources-list">
+                    <ul>
+                        <li><i class="fas fa-microscope"></i> **UNESCO - Ética de la IA:** Publicaciones sobre la ética,
+                            la gobernanza y la inclusión en la inteligencia artificial, crucial para el debate en la
+                            industria creativa.</li>
+                        <li><i class="fas fa-university"></i> **Reportes de Grand View Research:** Análisis de mercado y
+                            pronósticos del crecimiento de la IA en el sector de medios y entretenimiento.</li>
+                        <li><i class="fas fa-scroll"></i> **WEF (World Economic Forum):** Documentos y reportes sobre el
+                            impacto de la IA en el futuro del trabajo y la innovación en entretenimiento y deportes.
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div class="scroll-to-top" onclick="scrollToTop()">
+        <i class="fas fa-chevron-up"></i>
+    </div>
+
+    <script src="script.js"></script>
+    <footer id="contacto" class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img class="logo" src="./assets/images/images.png" alt="">
+                    <div class="brand-info">
+                        <h3>NIFE</h3>
+                        <p>Explorando el futuro de la IA en el entretenimiento</p>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <div class="link-group">
+                        <h4>Navegación</h4>
+                        <ul>
+                            <li><a href="index.html">Inicio</a></li>
+                            <li><a href="tecnologias.html">Tecnologías</a></li>
+                            <li><a href="noticias.html">Noticias</a></li>
+                            <li><a href="juegos.html">Juegos</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="link-group">
+                        <h4>Recursos</h4>
+                        <ul>
+                            <li><a href="https://www.grandviewresearch.com/industry-analysis/artificial-intelligence-ai-media-entertainment-market-report"
+                                    target="_blank">Reportes de Mercado</a></li>
+                            <li><a href="https://amt-lab.org/blog/2024/9/a-new-era-of-ai-in-the-entertainment-industry"
+                                    target="_blank">Investigación Académica</a></li>
+                            <li><a href="https://reports.weforum.org/docs/WEF_Artificial_Intelligence_in_Media_Entertainment_and_Sport_2025.pdf"
+                                    target="_blank">Reporte WEF</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="link-group">
+                        <h4>Síguenos</h4>
+                        <div class="social-links">
+                            <a href="https://instagram.com/_gginocolombano" target="_blank">
+                                <i class="fab fa-instagram"></i>
+                                @_gginocolombano
+                            </a>
+                            <a href="https://youtube.com/@ginocolombano4418" target="_blank">
+                                <i class="fab fa-youtube"></i>
+                                @ginocolombano4418
+                            </a>
+                            <a href="https://tiktok.com/@gginocolombano_" target="_blank">
+                                <i class="fab fa-tiktok"></i>
+                                @gginocolombano_
+                            </a>
+                            <a href="mailto:ginocolombano557@gmail.com">
+                                <i class="fas fa-envelope"></i>
+                                ginocolombano557@gmail.com
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 NIFE - Instituto La Santísima Trinidad. Todos los derechos reservados.</p>
+                <p class="attribution">Desarrollado con ❤️ para explorar el futuro de la IA en entretenimiento</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="scroll-to-top" onclick="scrollToTop()">
+        <i class="fas fa-chevron-up"></i>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
